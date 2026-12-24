@@ -1,0 +1,28 @@
+## React Testing Library (RTL):
+The library has many useful functions for testing the DOM. 
+
+## How to test React components:
+
+In source directory, set up dependency chain as usual: main.jsx depends on App.jsx, 
+which depends on your custom components for the job.
+
+Both App.jsx and .jsx for your components can be imported into .test.jsx 
+files, such as App.test.jsx. Vitest will pick them up and run the tests,
+just like in Jest. They're stored in /tests directory.
+
+Running tests: npm run test will run vitest (as specified in package.json)
+Vitest is already in watch mode, "Waiting for file changes..."
+
+## React Testing Library: about the "render" command:
+
+"We say “render”, but you won’t see any screen. Back in the RTL setup article just now, 
+one of the packages installed is jsdom, which simulates the DOM (including events) in 
+memory without actually laying anything out visually like in a browser, and that allows
+us to parse its contents for our tests. This is different to and much less complex than 
+other libraries that actually run a real browser environment for more complex end-to-end 
+tests "
+
+## Extra links 
+https://www.theodinproject.com/lessons/node-path-react-new-introduction-to-react-testing#ui-testing 
+https://testing-library.com/docs/queries/about/ 
+
