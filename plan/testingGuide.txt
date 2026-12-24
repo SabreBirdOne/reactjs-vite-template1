@@ -22,6 +22,25 @@ us to parse its contents for our tests. This is different to and much less compl
 other libraries that actually run a real browser environment for more complex end-to-end 
 tests "
 
+## React Testing Library: summary of query functions 
+
+Type of Query	0 Matches	    1 Match	            >1 Matches	    Retry (Async/Await)
+
+Single Element				
+getBy...	    Throw error	    Return element	    Throw error	    No
+queryBy...	    Return null	    Return element	    Throw error	    No
+findBy...	    Throw error	    Return element	    Throw error	    Yes
+
+Multiple Elements				
+getAllBy...	    Throw error	    Return array	    Return array	No
+queryAllBy...	Return []	    Return array	    Return array	No
+findAllBy...	Throw error	    Return array	    Return array	Yes
+
+"The test should resemble how users interact with your code (component, page, etc.) as much as possible."
+As testers, we prefer these functions (first function most preferred): 
+ByRole > ByLabelText > ByPlaceHolderText > ByText > ByDisplayValue > ByAltText > ByTitle > ByTestId
+
+
 ## Extra links 
 https://www.theodinproject.com/lessons/node-path-react-new-introduction-to-react-testing#ui-testing 
 https://testing-library.com/docs/queries/about/ 
